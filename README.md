@@ -30,40 +30,11 @@ Although previous research has investigated how demographic factors influence in
 
 ## Data Understanding
 
-We used 2023 Behavioral Risk Factor Surveillance System (BRFSS) survey data [publicly available on the Center for Disease Control and Prevention (CDC) website](https://www.cdc.gov/brfss/annual_data/annual_2023.html "Link to 2023 BRFSS information") (CDC, 2025c). According to the [2023 BRFSS Overview](https://www.cdc.gov/brfss/annual_data/2023/pdf/Overview_2023-508.pdf), the Behavioral Risk Factor Surveillance System (BRFSS) collected survey data as a collaborative effort among all of the U.S. states, participating U.S. territories, and the CDC’s Population Health Surveillance Branch to measure health-related risks, chronic health conditions, and use of preventive healthcare services to inform future legislation to improve the health of U.S. residents (CDC, 2025a; CDC, 2022b). Specifically, state health departments conducted telephone interviews seven days a week, both day and night, during each calendar month throughout 2023 (CDC, 2025a).
+We used 2023 Behavioral Risk Factor Surveillance System (BRFSS) survey data [publicly available on the Center for Disease Control and Prevention (CDC) website](https://www.cdc.gov/brfss/annual_data/annual_2023.html "Link to 2023 BRFSS information") (CDC, 2025c). We used this dataset because it included relevant demographic, health-related, and geographic variables needed to investigate our research question, along with a large sample size.
 
-We selected the 2023 BRFSS dataset because it included relevant demographic, health-related, and geographic variables needed to investigate our research question, along with a large sample size. Using a single year’s dataset also allowed us to examine vaccination patterns within a consistent survey period.
+The original dataset contained 433,323 respondents and 350 variables. After data preparation and complete-case filtering, the final analytic sample included 65,507 respondents.
 
-### Importing Data
-
-``` r
-# downloads the BRFSS survey data automatically from CDC website
-temp <- tempfile()
-
-download.file("https://www.cdc.gov/brfss/annual_data/2023/files/LLCP2023XPT.zip", temp, mode="wb")
-unzip(temp, list = TRUE)
-```
-
-    ##            Name     Length                Date
-    ## 1 LLCP2023.XPT  1205554400 2024-09-10 15:16:00
-
-``` r
-# The file downloaded from the site happens to have an extra space at the end. 
-data <- read_xpt(unz(temp, "LLCP2023.XPT "))
-```
-
-### Overview of Data
-
-There are 433323 people (rows) and 350 columns in the 2023 BRFSS dataset:
-
-``` r
-# how many rows/cols? 
-dim(data)
-```
-
-    ## [1] 433323    350
-
-Due to the size of the dataset, we only list the relevant attributes and variables that we transformed or merged in the table in the next section. However, the CDC also maintains [a detailed codebook](https://www.cdc.gov/brfss/annual_data/2023/zip/codebook23_llcp-v2-508.zip "Download the codebook") for more information on the other variables we did not include (CDC, 2025b).
+Due to the size of the dataset, we only list the relevant attributes and variables that we transformed or merged in the table. Please see [the CDC's detailed codebook](https://www.cdc.gov/brfss/annual_data/2023/zip/codebook23_llcp-v2-508.zip "Download the codebook")(CDC, 2025b) for more information on the other variables we did not include.
 
 ``` r
 # only keep the variables of interest
@@ -72,24 +43,6 @@ data <- data |>
          "RRCLASS3", "_HLTHPL1", "FLUSHOT7", 
          "COVIDVA1", "CHCKDNY2", 
          "CHCCOPD3", "CHCOCNC1")
-
-# overview of the data
-glimpse(data)
-```
-
-    ## Rows: 433,323
-    ## Columns: 11
-    ## $ `_STATE`   <dbl> 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,…
-    ## $ SEXVAR     <dbl> 2, 2, 2, 2, 2, 2, 1, 2, 2, 1, 1, 2, 2, 1, 2, 2, 2, 1, 2, 1,…
-    ## $ `_EDUCAG`  <dbl> 3, 3, 2, 3, 3, 3, 2, 3, 3, 2, 3, 2, 4, 3, 3, 2, 4, 4, 3, 2,…
-    ## $ MARITAL    <dbl> 1, 2, 3, 1, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 3, 3, 1, 3, 3,…
-    ## $ RRCLASS3   <dbl> NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA,…
-    ## $ `_HLTHPL1` <dbl> 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,…
-    ## $ FLUSHOT7   <dbl> 2, 1, 1, 1, 2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 1, 1, 2, 1,…
-    ## $ COVIDVA1   <dbl> NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA,…
-    ## $ CHCKDNY2   <dbl> 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 7, 1, 2, 2,…
-    ## $ CHCCOPD3   <dbl> 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 1, 2, 1, 2, 2, 2,…
-    ## $ CHCOCNC1   <dbl> 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 2, 1, 2, 2, 2, 2, 2, 2, 2, 1,…
 
 <table style="width:100%;">
 <colgroup>
