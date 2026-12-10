@@ -24,12 +24,6 @@ In March 2020, the World Health Organization declared COVID-19 a global pandemic
 
 COVID-19 soon became a politically polarized issue in the U.S., partially owing to partisan differences in political leaders’ acceptance of public health responses (Bolsen & Palm, 2022). Political identity and trust in scientific institutions were consequently associated with individuals’ willingness to receive COVID-19 vaccinations (Jennings et al., 2023). Additionally, vaccination patterns varied across demographic and geographic groups, suggesting that individual and contextual characteristics may contribute to differences in vaccine uptake (Bolsen & Palm, 2022).
 
-More formally, the modified Health Belief Model (HBM) framework used by Al-Shurman et al. (2021) posits that demographic characteristics may, in part, influence individuals’ intentions to receive the COVID-19 vaccine. These characteristics may interact with social and contextual factors, as well as individual perceptions of vaccines and healthcare, to shape vaccination intentions. However, because the model focuses on vaccination intentions rather than actual vaccination behavior, it remains unclear whether these factors predict whether individuals follow through with COVID-19 vaccination.
-
-[<img src="https://mdpi-res.com/ijerph/ijerph-18-09342/article_deploy/html/images/ijerph-18-09342-g003.png" alt="Figure 1. Conceptual framework for predictors based on the modified health belief model (Al-Shurman et al., 2021)." />](https://pubmed.ncbi.nlm.nih.gov/34501932/)
-
-*Figure 1*. Conceptual framework for predictors based on the modified health belief model (Al-Shurman et al., 2021).
-
 Although previous research has investigated how demographic factors influence intent to obtain COVID-19 vaccinations during the heart of the pandemic, fewer studies have examined the complex interplay between demographic factors, individual perceptions about healthcare and vaccinations, and systemic barriers that may impact vaccination status, particularly in the years after COVID mandates and restrictions were relaxed. To bridge this gap in the literature, we investigated the following question:
 
 > **How accurately can demographic, health-related, and geographic characteristics predict whether an individual has received a COVID-19 vaccination?**
