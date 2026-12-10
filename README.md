@@ -146,35 +146,26 @@ The Youden cutoff improved the model's balanced accuracy from 52.9% to 76.6% and
 
 #### Test ROC Curve
 
-The model achieved a test AUC of 0.8206, consistent with its validation AUC of 0.8236. This suggests that its ability to distinguish between vaccinated and unvaccinated respondents generalized well to previously unseen observations.
+The model achieved a test AUC of 0.8206, consistent with its validation AUC of 0.8236. This suggests that its ability to distinguish between vaccinated and unvaccinated respondents generalized fairly well to unseen observations.
 
 ![Test ROC Curve](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/test-auc-1.png)
 
 ## Conclusions
 
-Our primary goal was to examine how accurately demographic, health-related, and geographic characteristics could predict individuals’ COVID-19 vaccination status using data from the 2023 BRFSS dataset. Specifically, we looked at participants’ education level, marital status, sex, race/ethnicity, past-year flu vaccination status, health insurance coverage, selected underlying health conditions, and U.S. Census division as predictors in a logistic regression model to predict whether individuals reported receiving at least one COVID-19 vaccination. Several demographic, health-related, and geographic categories were significantly associated with vaccination odds, although respondent sex was not.
+The logistic regression model demonstrated good ability to distinguish between vaccinated and unvaccinated respondents, achieving a test AUC of **0.8206** (validation AUC = 0.8236). Education, race/ethnicity, marital status, flu vaccination, health insurance, selected underlying health conditions, and Census division were significantly associated with vaccination odds, while sex was not.
 
-Overall, the model demonstrated good discriminatory ability on the test set (*n* = 13,102, ROC-AUC = 0.8206). The validation AUC was similarly high (0.8236), suggesting that the model’s ability to distinguish between vaccinated and unvaccinated individuals was consistent across both the validation and test sets. The logistic regression results also showed that several demographic, health-related, and geographic characteristics were associated with COVID-19 vaccination status, while respondent sex was not significantly associated.
-
-We observed that the class imbalance between vaccinated and unvaccinated individuals (~85% vs. ~15%) influenced the trade-offs in classification performance. The standard 0.50 cutoff resulted in high overall accuracy (85.1%) and sensitivity (99.1%), but low specificity (6.8%) for unvaccinated respondents. In comparison, using the Youden index to select a classification threshold of 0.8442 on the validation set improved test-set specificity to 85.1% and balanced accuracy to 76.6%, at the cost of reducing sensitivity to 68.1% and overall accuracy to 70.7%. These findings demonstrate how classification threshold selection can affect a model’s ability to identify individuals in the minority outcome group.
+Because approximately 85% of respondents were vaccinated, the default 0.50 threshold produced high accuracy (85.1%) but low specificity (6.8%). Using the Youden cutoff of 0.8442 improved test-set specificity to 85.1% and balanced accuracy to 76.6%.
 
 ### Limitations
 
-We note that our findings are limited by the nature of the 2023 BRFSS dataset. The BRFSS collects self-reported data from one randomly selected adult respondent per household; the survey is also administered over the phone with a state public health official (CDC, 2022a). Due to the political polarization surrounding COVID-19 vaccination and vaccination status in the U.S., it is possible that individuals may not have answered truthfully. Moreover, the randomly selected adult respondent’s vaccination status and characteristics may not reflect those of the rest of their household. Because data collection occurred throughout 2023 and the survey is cross-sectional, responses reflect only a limited snapshot from when an individual was interviewed in 2023 rather than their current status.
-
-In addition, because we inherit the limitations of the scope of the BRFSS data, we could not assess other key drivers of vaccination, such as access to places that provide vaccination, as well as individual perceptions, including perceived risk, trust in institutions, and political or ideological factors, that Al-Shurman et al. (2021) posited as important in the Health Belief Model for vaccination intention.
-
-For our analysis specifically, we converted states into Census divisions and dropped three divisions that did not have any valid responses available after filtering the data to retain only respondents with valid responses to all predictor variables. This may have obscured state-level differences within a region and excluded geographic areas that were not represented in the model. Additionally, because our analysis used complete cases, the resulting sample may differ from the broader BRFSS population, potentially limiting the generalizability of our findings.
-
-Additionally, our analysis did not incorporate BRFSS survey weights or account for the complex survey design. Consequently, our unweighted complete-case sample may not fully represent the broader U.S. adult population.
+- **Self-reported, cross-sectional data:** Responses may be affected by social desirability bias. Cross-sectional data reflects vaccination status only at the time of the 2023 survey.
+- **Limited predictors:** The BRFSS dataset did not assess other important factors such as vaccine access, perceived risk, institutional trust, or political attitudes that may influence vaccination status and intent. 
+- **Geographic coverage:** Three Census divisions were absent from the final complete-case sample, limiting geographic comparisons.
+- **Complete-case analysis:** Excluding respondents with missing predictor data may also limit generalizability.
 
 ### Future Directions
 
-From these insights, public health organizations such as the CDC and policymakers interested in promoting public welfare may consider further investigating the relationships between routine preventive care, such as seasonal flu vaccination, health insurance coverage, and COVID-19 vaccination. Our findings also revealed associations between education level, geographic division, and vaccination patterns. As such, future public health outreach strategies may benefit from considering available resources and the unique needs of local communities when developing targeted interventions.
-
-Future analyses may also benefit from going beyond additive models. Adding interaction terms would allow for the effects of predictors to vary across subgroups, which may account for more nuance among the demographic and health-related variables. Moreover, future work may benefit from analyzing more recent data to compare how COVID-19 vaccination status, intentions, and attitudes towards vaccination have changed in the years since the conclusion of the pandemic. Comparing BRFSS findings with [data from other public health organizations, such as the WHO](https://data.who.int/dashboards/covid19/data#:~:text=Quarterly%20timeseries%20data%20on%20the%20uptake%20of,Download.%20*%202024%20COVID%2D19%20vaccination%20policy%20data. "Link to WHO data"), could also provide an international perspective on vaccination patterns and allow for comparisons across different populations and public health contexts.
-
-Since the BRFSS lacked direct assessments of vaccination attitudes, we would be interested in further exploring the relationships between the predictors we included, individual perceptions of vaccination, and COVID-19 vaccination status. Ideally, acquiring qualitative or longitudinal data may provide richer insights into personal reasons and, more importantly, systemic barriers that may contribute to disparities in COVID-19 vaccination status across the U.S.
+Future research could examine interactions between demographic, health-related, and geographic predictors, incorporate more recent vaccination data, and investigate factors not captured by BRFSS, particularly vaccine access and individual attitudes. Qualitative or longitudinal research and comparisons with [data from other public health organizations, such as the WHO](https://data.who.int/dashboards/covid19/data#:~:text=Quarterly%20timeseries%20data%20on%20the%20uptake%20of,Download.%20*%202024%20COVID%2D19%20vaccination%20policy%20data. "Link to WHO data"), could provide additional insight into vaccination patterns and barriers.
 
 ## References
 
