@@ -9,7 +9,7 @@ Here, we present a summary of our Final Project. For more in-depth information, 
 
 ### Table of Contents
 
-1. [Introduction](#introduction)
+1. [Business Understanding](#business-understanding)
 2. [Data Understanding](#data-understanding)
 3. [Exploratory Data Analysis](#exploratory-data-analysis)
 4. [Modeling & Evaluating](#modeling--evaluating)
