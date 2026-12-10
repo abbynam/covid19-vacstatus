@@ -176,10 +176,20 @@ Since the BRFSS lacked direct assessments of vaccination attitudes, we would be 
 
 ## More Information
 
+Please direct any further inquiries about this project to Abby Nam (nama@lafayette.edu) and/or Lilly Zarmehrbakhsh (zarmehrl@lafayette.edu).
 
+### Youtube Links
+* [Tutorial for Notebook](PLACEHOLDERLINK)
+* [Presentation](PLACEHOLDERLINK)
+
+### Run Notebook on Kaggle Cloud
+
+### IO Website
+
+### Data Source
+[2023 BRFSS Dataset](https://www.cdc.gov/brfss/annual_data/annual_2023.html)
 
 ## References
-
 Al-Shurman, B. A., Khan, A. F., Mac, C., Majeed, M., & Butt, Z. A. (2021). What demographic, social, and contextual factors influence the intention to use COVID-19 vaccines: A scoping review. International Journal of Environmental Research and Public Health, 18(17), 9342. PMC. <https://doi.org/10.3390/ijerph18179342>
 
 Bolsen, T., & Palm, R. (2022). Politicization and COVID-19 vaccine resistance in the U.S. Progress in Molecular Biology and Translational Science, 188(1), 81–100. <https://doi.org/10.1016/bs.pmbts.2021.10.002>
