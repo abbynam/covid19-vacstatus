@@ -144,12 +144,11 @@ The Youden cutoff improved the model's balanced accuracy from 52.9% to 76.6% and
   &#10;</table>
 </div>
 
-#### ROC Curve
+#### Test ROC Curve
 
 The model achieved a test AUC of 0.8206, consistent with its validation AUC of 0.8236. This suggests that its ability to distinguish between vaccinated and unvaccinated respondents generalized well to previously unseen observations.
 
-Test ROC Curve: 
-![](DS_FinalProject_Dec9_files/figure-gfm/test-auc-1.png)<!-- -->
+![Test ROC Curve](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/test-auc-1.png)
 
 ## Conclusions
 
