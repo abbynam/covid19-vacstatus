@@ -5,7 +5,7 @@ README
 
 ### Lilly Zarmehrbakhsh and Abby Nam
 
-Here, we present a summary of our Final Project. For more in-depth information, please see the link to our walkthrough video, presentation, and link to run the RMarkdown file in Kaggle Cloud provided in the More Information section. 
+Here, we present a condensed summary of our Final Project. For more in-depth information, please see the link to our walkthrough video, presentation, and link to run the code notebook in Kaggle Cloud, provided in the More Information section. 
 
 ### Table of Contents
 
