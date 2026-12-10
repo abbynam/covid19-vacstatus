@@ -32,7 +32,7 @@ Although previous research has investigated how demographic factors influence in
 
 We used 2023 Behavioral Risk Factor Surveillance System (BRFSS) survey data [publicly available on the Center for Disease Control and Prevention (CDC) website](https://www.cdc.gov/brfss/annual_data/annual_2023.html "Link to 2023 BRFSS information") (CDC, 2025c). We used this dataset because it included relevant demographic, health-related, and geographic variables needed to investigate our research question, along with a large sample size.
 
-The original dataset contained 433,323 respondents and 350 variables. After data preparation and complete-case filtering, the final analytic sample included 65,507 respondents.
+The original dataset contained **433,323 respondents** and **350 variables**. After data preparation and complete-case filtering, the final analytic sample included **65,507 respondents**.
 
 Due to the size of the dataset, we only list the relevant attributes and variables that we transformed or merged in the table. Please see [the CDC's detailed codebook](https://www.cdc.gov/brfss/annual_data/2023/zip/codebook23_llcp-v2-508.zip "Download the codebook") (CDC, 2025b) for more information.
 
