@@ -18,7 +18,7 @@ Here, we present a summary of our Final Project. For more in-depth information, 
 7. [Future Directions](#future-directions)
 8. [References](#references)
 
-## Introduction
+## Business Understanding
 
 In March 2020, the World Health Organization declared COVID-19 a global pandemic. In response to mounting fatalities, vaccines were rapidly developed and tested by biotechnology companies such as Pfizer and Moderna. In the U.S., vaccines became publicly available as early as December 2020. From December 2020 through November 2022, COVID-19 vaccination programs across the U.S. were estimated to have prevented more than 18.5 million additional hospitalizations and 3.2 million additional deaths (Fitzpatrick et al., 2022).
 
