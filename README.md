@@ -1,6 +1,3 @@
-README
-================
-
 # What Factors Predict COVID-19 Vaccination Status?
 
 ### Lilly Zarmehrbakhsh and Abby Nam
