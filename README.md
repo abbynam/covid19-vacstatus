@@ -116,7 +116,7 @@ The model achieved an AUC of 0.8236 on the validation set and 0.8206 on the held
 
 Because approximately 85% of respondents were vaccinated and 15% were unvaccinated, the default 0.50 classification threshold could favor predictions of the majority class (vaccinated). We therefore used the Youden index on the validation set to select an alternative classification threshold of 0.8442. We then compared the performance of the default and selected thresholds on the test set. 
 
-The default 0.50 threshold achieved 85.1% accuracy and 99.1% sensitivity but only 6.8% specificity, showing that the model struggled to correctly identify unvaccinated individuals. In contrast, the Youden threshold of 0.8442 achieved 70.7% accuracy, 68.1% sensitivity, and 85.1% specificity. Balanced accuracy increased from 52.9% to 76.6%, indicating a better balance between identifying vaccinated and unvaccinated individuals. Although the Youden threshold reduced overall accuracy and sensitivity, it improved specificity.
+The Youden cutoff improved the model's balanced accuracy from 52.9% to 76.6% and specificity from 6.8% to 85.1%. Although overall accuracy and sensitivity decreased, the alternative threshold provided a better balance between identifying vaccinated and unvaccinated respondents.
 
 <div id="xfhpfjmmwd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
 <table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
@@ -144,32 +144,11 @@ The default 0.50 threshold achieved 85.1% accuracy and 99.1% sensitivity but onl
   &#10;</table>
 </div>
 
-We also looked at the test set AUC to see how well the model distinguishes vaccinated vs. unvaccinated people across all possible classification thresholds, and generated the test ROC curve.
+#### ROC Curve
 
-The model achieved an AUC of 0.8206 on the test set, indicating it was good at discriminating between vaccinated and unvaccinated individuals. This was consistent with the validation AUC of 0.8236, suggesting that the model’s discriminatory performance generalized well to unseen observations.
+The model achieved a test AUC of 0.8206, consistent with its validation AUC of 0.8236. This suggests that its ability to distinguish between vaccinated and unvaccinated respondents generalized well to previously unseen observations.
 
-``` r
-# calculate test set auc
-roc_test <- roc(
-  response = test_df$COVIDVAC,
-  predictor = test_df$pred_prob,
-  levels = c("Unvaccinated", "Vaccinated"),
-  direction = "<"
-)
-
-auc(roc_test)
-```
-
-    ## Area under the curve: 0.8206
-
-``` r
-# roc curve plot
-plot(
-  roc_test,
-  main = "Test Set ROC Curve"
-)
-```
-
+Test ROC Curve: 
 ![](DS_FinalProject_Dec9_files/figure-gfm/test-auc-1.png)<!-- -->
 
 ## Conclusions
