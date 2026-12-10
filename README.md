@@ -183,7 +183,8 @@ Please direct any further inquiries about this project to Abby Nam (nama@lafayet
 * [Presentation](PLACEHOLDERLINK)
 
 ### Run Code on Posit Cloud
-
+To run the RMarkdown file, click the "DS_FinalProject.Rmd" file under the Files panel. Install necessary packages and dependencies if prompted. For the best performance and readability, switch to Visual mode and run the chunks instead of knitting the document: 
+[Posit Cloud Link](https://posit.cloud/content/13527672)
 
 ### IO Website
 
