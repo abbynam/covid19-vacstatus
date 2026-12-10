@@ -34,15 +34,7 @@ We used 2023 Behavioral Risk Factor Surveillance System (BRFSS) survey data [pub
 
 The original dataset contained 433,323 respondents and 350 variables. After data preparation and complete-case filtering, the final analytic sample included 65,507 respondents.
 
-Due to the size of the dataset, we only list the relevant attributes and variables that we transformed or merged in the table. Please see [the CDC's detailed codebook](https://www.cdc.gov/brfss/annual_data/2023/zip/codebook23_llcp-v2-508.zip "Download the codebook") (CDC, 2025b) for more information on the other variables we did not include.
-
-```{r}
-# Only keep the variables of interest
-data <- data |> 
-  select("_STATE", "SEXVAR", "_EDUCAG", "MARITAL", 
-         "RRCLASS3", "_HLTHPL1", "FLUSHOT7", 
-         "COVIDVA1", "CHCKDNY2", "CHCCOPD3", "CHCOCNC1")
-```
+Due to the size of the dataset, we only list the relevant attributes and variables that we transformed or merged in the table. Please see [the CDC's detailed codebook](https://www.cdc.gov/brfss/annual_data/2023/zip/codebook23_llcp-v2-508.zip "Download the codebook") (CDC, 2025b) for more information.
 
 | Attribute | Description | Data Type |
 |:---|:---|:---|
