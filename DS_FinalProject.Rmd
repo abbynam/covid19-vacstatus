@@ -206,18 +206,6 @@ dim(data)
 
 Due to the size of the dataset, we only list the relevant attributes and variables that we transformed or merged in the table in the next section. However, the CDC also maintains [a detailed codebook](https://www.cdc.gov/brfss/annual_data/2023/zip/codebook23_llcp-v2-508.zip "Download the codebook") for more information on the other variables we did not include (CDC, 2025b).
 
-```{r filter-vars}
-# only keep the variables of interest
-data <- data |> 
-  select("_STATE", "SEXVAR", "_EDUCAG", "MARITAL", 
-         "RRCLASS3", "_HLTHPL1", "FLUSHOT7", 
-         "COVIDVA1", "CHCKDNY2", 
-         "CHCCOPD3", "CHCOCNC1")
-
-# overview of the data
-glimpse(data)
-```
-
 +------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------+
 | Attribute  | Description                                                                                                                                                                                                                                                     | Data Type |
 +:===========+:================================================================================================================================================================================================================================================================+:==========+
