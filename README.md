@@ -65,40 +65,41 @@ For more in-depth information on our findings, please see our notebook. We prese
 The following figures highlight key patterns in the 2023 BRFSS dataset, including respondent demographics, health characteristics, and differences in COVID-19 vaccination rates across selected predictors.
 
 ### Participant Characteristics
+Most respondents resided in the South Atlantic, West North Central, and Pacific divisions of the U.S. There were slightly more female respondents than male respondents. 42.9% of respondents were college graduates, and 51.8% of respondents were married. Most respondents identified as White, though a substantial proportion of participants did not respond to the race question.
 
 ![Demographic Characteristics](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/demo-viz-1.png)
 
-*Figure 3. Respondent demographics, including sex, education, marital status, race/ethnicity, and U.S. Census division.*
+A slightly higher percentage of individuals reported not receiving a flu vaccination within the past 12 months. The majority of respondents reported having health insurance coverage of some kind. Most participants did not report any of the selected underlying health conditions.
 
 ![Health Characteristics](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/health-viz-1.png)
 
-*Figure 4. Respondent health characteristics, including health insurance coverage, past-year flu vaccination, and selected underlying health conditions.*
+Most participants reported being vaccinated for COVID-19 at least once. Note that a substantial proportion of participants did not respond to this question.
 
 ![COVID-19 Vaccination Status](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/covid-viz-1.png)
 
 *Figure 5. Distribution of respondents by COVID-19 vaccination status.*
 
-### COVID-19 Vaccination Across Selected Predictors
+### COVID-19 Vaccination Across Predictors
 
 The following figures compare COVID-19 vaccination rates across selected health-related, geographic, and demographic characteristics. These comparisons use pairwise complete cases, so sample sizes vary between figures.
 
+Respondents who were vaccinated for the flu in the past 12 months reported a higher COVID-19 vaccination rate than those who were not vaccinated for the flu:
+
 ![COVID-19 Vaccination by Flu Vaccination Status](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/flu-vaccination-1.png)
 
-*Figure 6. COVID-19 vaccination rates by past-year flu vaccination status.*
+Respondents who had health insurance coverage reported a higher COVID-19 vaccination rate than those who did not:
 
 ![COVID-19 Vaccination by Health Insurance Status](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/health-insr-1.png)
 
-*Figure 7. COVID-19 vaccination rates by health insurance coverage.*
+COVID-19 vaccination rates seem to also vary across Census divisions. We only kept respondents with non-missing COVIDVAC and DIVISION responses, so more divisions appear here than in the final analytic sample.
 
 ![COVID-19 Vaccination by Census Division](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/division-status-1.png)
 
-*Figure 8. COVID-19 vaccination rates across U.S. Census divisions.*
+College graduates had the highest vaccination rate. This percentage decreased among respondents with some college education, high school graduates, and respondents without a high school diploma. Overall, the results suggest a positive relationship between education level and COVID-19 vaccination, with respondents who had higher levels of education more likely to report being vaccinated.
 
 ![COVID-19 Vaccination by Education Level](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/edu-graph-1.png)
 
-*Figure 9. COVID-19 vaccination rates by education level.*
-
-## Model Evaluation
+## Modeling & Evaluating
 
 The following ROC curves illustrate the model's ability to distinguish between vaccinated and unvaccinated respondents on the validation and held-out test sets.
 
@@ -109,8 +110,6 @@ The following ROC curves illustrate the model's ability to distinguish between v
 ![Test ROC Curve](https://raw.githubusercontent.com/abbynam/covid19-vacstatus/main/DS_FinalProject_files/figure-gfm/test-auc-1.png)
 
 *Figure 11. ROC curve and AUC for the held-out test set.*
-
-## Modeling & Evaluating
 
 Once again, our research question was:
 
