@@ -58,9 +58,7 @@ Due to the size of the dataset, we only list the relevant attributes and variabl
 
 ## Exploratory Data Analysis
 
-Because most of our variables were nominal or ordinal, we used bar graphs to display their distributions. Figures 3–5 illustrate participant demographics, health characteristics, and COVID-19 vaccination status. Figures 6–9 explore how COVID-19 vaccination rates vary across selected participant characteristics.
-
-The number of valid responses varied across variables due to missing data. Therefore, the percentages shown in Figures 3–5 are calculated using the respondents with valid responses for each respective variable, rather than the entire BRFSS sample (*N* = 433,323). This is important for variables such as race, which had many missing responses.
+For more in-depth information on our findings, please see our notebook. We present the most interesting findings from our EDA here. 
 
 ``` r
 # Prepare labeled data for visualization
