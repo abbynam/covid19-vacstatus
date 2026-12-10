@@ -3,9 +3,22 @@ README
 
 # What Factors Predict COVID-19 Vaccination Status?
 
-Lilly Zarmehrbakhsh and Abby Nam
+### Lilly Zarmehrbakhsh and Abby Nam
 
-## Business Understanding
+Here, we present a summary of our Final Project. For more in-depth information, please see the link to our walkthrough video, presentation, and link to run the RMarkdown file in Kaggle Cloud provided below. 
+
+### Table of Contents
+
+1. [Introduction](#introduction)
+2. [Data Understanding](#data-understanding)
+3. [Exploratory Data Analysis](#exploratory-data-analysis)
+4. [Modeling & Evaluating](#modeling--evaluating)
+5. [Conclusions](#conclusions)
+6. [Limitations](#limitations)
+7. [Future Directions](#future-directions)
+8. [References](#references)
+
+## Introduction
 
 In March 2020, the World Health Organization declared COVID-19 a global pandemic. In response to mounting fatalities, vaccines were rapidly developed and tested by biotechnology companies such as Pfizer and Moderna. In the U.S., vaccines became publicly available as early as December 2020. From December 2020 through November 2022, COVID-19 vaccination programs across the U.S. were estimated to have prevented more than 18.5 million additional hospitalizations and 3.2 million additional deaths (Fitzpatrick et al., 2022).
 
