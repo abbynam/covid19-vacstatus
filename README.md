@@ -36,87 +36,27 @@ The original dataset contained 433,323 respondents and 350 variables. After data
 
 Due to the size of the dataset, we only list the relevant attributes and variables that we transformed or merged in the table. Please see [the CDC's detailed codebook](https://www.cdc.gov/brfss/annual_data/2023/zip/codebook23_llcp-v2-508.zip "Download the codebook") (CDC, 2025b) for more information on the other variables we did not include.
 
-``` r
-# only keep the variables of interest
+```{r}
+# Only keep the variables of interest
 data <- data |> 
   select("_STATE", "SEXVAR", "_EDUCAG", "MARITAL", 
          "RRCLASS3", "_HLTHPL1", "FLUSHOT7", 
-         "COVIDVA1", "CHCKDNY2", 
-         "CHCCOPD3", "CHCOCNC1")
+         "COVIDVA1", "CHCKDNY2", "CHCCOPD3", "CHCOCNC1")
+```
 
-<table style="width:100%;">
-<colgroup>
-<col style="width: 5%" />
-<col style="width: 80%" />
-<col style="width: 13%" />
-</colgroup>
-<thead>
-<tr>
-<th style="text-align: left;">Attribute</th>
-<th style="text-align: left;">Description</th>
-<th style="text-align: left;">Data Type</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><code>_STATE</code></td>
-<td style="text-align: left;">Federal Information Processing Standard (FIPS) code for 48 states, the District of Columbia, and some U.S. territories, including Guam, Puerto Rico, and Virgin Islands. Excludes Kentucky and Pennsylvania because not enough data could be collected on them.</td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>SEXVAR</code></td>
-<td style="text-align: left;"><p>Self-reported participant sex.</p>
-<p><em>Note.</em> Intersex, nonbinary, and gender-diverse individuals are excluded. No further questions about gender are asked.</p></td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>_EDUCAG</code></td>
-<td style="text-align: left;"><p>Education level of the respondent</p>
-<p><em>Note.</em> No college education beyond implied undergraduate education is collected.</p></td>
-<td style="text-align: left;">Ordinal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>MARITAL</code></td>
-<td style="text-align: left;">Marital status of respondent</td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>RRCLASS3</code></td>
-<td style="text-align: left;">Respondent race, as perceived by others</td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>_HLTHPL1</code></td>
-<td style="text-align: left;">Does respondent have health insurance</td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>FLUSHOT7</code></td>
-<td style="text-align: left;">Did respondent receive a flu shot in the past 12 months</td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>COVIDVA1</code></td>
-<td style="text-align: left;">Has respondent ever received at least one dose of the COVID-19 vaccine?</td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>CHCOCNC1</code></td>
-<td style="text-align: left;">Has respondent ever had any form of cancer?</td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>CHCKDNY2</code></td>
-<td style="text-align: left;">Does respondent have kidney disease?</td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-<tr>
-<td style="text-align: left;"><code>CHCCOPD3</code></td>
-<td style="text-align: left;">Does respondent have a respiratory disease?</td>
-<td style="text-align: left;">Nominal</td>
-</tr>
-</tbody>
-</table>
+| Attribute | Description | Data Type |
+|:---|:---|:---|
+| `_STATE` | Federal Information Processing Standard (FIPS) code identifying states and territories represented in the dataset. Kentucky and Pennsylvania are excluded from the 2023 data. | Nominal |
+| `SEXVAR` | Self-reported participant sex. The survey does not collect additional gender identity information. | Nominal |
+| `_EDUCAG` | Education level of the respondent. | Ordinal |
+| `MARITAL` | Marital status of the respondent. | Nominal |
+| `RRCLASS3` | Respondent race, as perceived by others. | Nominal |
+| `_HLTHPL1` | Whether the respondent has health insurance. | Nominal |
+| `FLUSHOT7` | Whether the respondent received a flu shot in the past 12 months. | Nominal |
+| `COVIDVA1` | Whether the respondent has ever received at least one dose of a COVID-19 vaccine. | Nominal |
+| `CHCOCNC1` | Whether the respondent has ever had any form of cancer. | Nominal |
+| `CHCKDNY2` | Whether the respondent has kidney disease. | Nominal |
+| `CHCCOPD3` | Whether the respondent has a respiratory disease. | Nominal |
 
 #### Number of Non-NA Values Per Variable
 
