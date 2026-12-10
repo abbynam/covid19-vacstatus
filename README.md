@@ -53,7 +53,8 @@ Due to the size of the dataset, we only list the relevant attributes and variabl
 ### Data Preparation
 * For ease of analysis and the purpose of our research question, we recoded responses where individuals responded "Refused" and "Don't know/Not sure" as Missing (NA) across all variables. 
 * We created a new composite variable, IMMUNOCOMP, that represents individuals who have underlying health conditions (cancer, kidney disease, respiratory disease). 
-* We also transformed the STATE variable into the U.S. Census divisions: 
+* We also transformed the STATE variable into the U.S. Census divisions:
+[![](https://raw.githubusercontent.com/abbynam/ds201_finalproject/main/censusregions.png)](https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf)
 
 ## Exploratory Data Analysis
 
