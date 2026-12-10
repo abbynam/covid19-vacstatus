@@ -188,6 +188,7 @@ To run the RMarkdown file, click the "DS_FinalProject.Rmd" file under the Files 
 [Posit Cloud Link](https://posit.cloud/content/13527672)
 
 ### IO Website
+[Github Pages Link](https://abbynam.github.io/covid19-vacstatus/)
 
 ### Data Source
 [2023 BRFSS Dataset](https://www.cdc.gov/brfss/annual_data/annual_2023.html)
