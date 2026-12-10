@@ -60,8 +60,6 @@ Due to the size of the dataset, we only list the relevant attributes and variabl
 
 For more in-depth information on our findings, please see our notebook. We present the most interesting findings from our EDA here. 
 
-## Exploratory Data Analysis
-
 The following figures highlight key patterns in the 2023 BRFSS dataset, including respondent demographics, health characteristics, and differences in COVID-19 vaccination rates across selected predictors.
 
 ### Participant Characteristics
