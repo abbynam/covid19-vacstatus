@@ -5,7 +5,7 @@ README
 
 ### Lilly Zarmehrbakhsh and Abby Nam
 
-Here, we present a condensed summary of our Final Project. For more in-depth information, please see the link to our walkthrough video, presentation, and link to run the code notebook in Kaggle Cloud, provided in the More Information section. 
+Here, we present a condensed summary of our Final Project. For more in-depth information, please see the link to our walkthrough video, presentation, and link to run the code notebook in Posit Cloud, provided in the More Information section. 
 
 ### Table of Contents
 
@@ -182,7 +182,8 @@ Please direct any further inquiries about this project to Abby Nam (nama@lafayet
 * [Tutorial for Notebook](PLACEHOLDERLINK)
 * [Presentation](PLACEHOLDERLINK)
 
-### Run Notebook on Kaggle Cloud
+### Run Code on Posit Cloud
+
 
 ### IO Website
 
