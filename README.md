@@ -5,7 +5,7 @@ README
 
 ### Lilly Zarmehrbakhsh and Abby Nam
 
-Here, we present a summary of our Final Project. For more in-depth information, please see the link to our walkthrough video, presentation, and link to run the RMarkdown file in Kaggle Cloud provided below. 
+Here, we present a summary of our Final Project. For more in-depth information, please see the link to our walkthrough video, presentation, and link to run the RMarkdown file in Kaggle Cloud provided in the More Information section. 
 
 ### Table of Contents
 
@@ -16,7 +16,8 @@ Here, we present a summary of our Final Project. For more in-depth information, 
 5. [Conclusions](#conclusions)
 6. [Limitations](#limitations)
 7. [Future Directions](#future-directions)
-8. [References](#references)
+8. [More Information](#more-information)
+9. [References](#references)
 
 ## Business Understanding
 
@@ -166,6 +167,8 @@ Because approximately 85% of respondents were vaccinated, the default 0.50 thres
 ### Future Directions
 
 Future research could examine interactions between demographic, health-related, and geographic predictors, incorporate more recent vaccination data, and investigate factors not captured by BRFSS, particularly vaccine access and individual attitudes. Qualitative or longitudinal research and comparisons with [data from other public health organizations, such as the WHO](https://data.who.int/dashboards/covid19/data#:~:text=Quarterly%20timeseries%20data%20on%20the%20uptake%20of,Download.%20*%202024%20COVID%2D19%20vaccination%20policy%20data. "Link to WHO data"), could provide additional insight into vaccination patterns and barriers.
+
+## More Information
 
 ## References
 
