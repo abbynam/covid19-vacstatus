@@ -177,7 +177,7 @@ Please direct any further inquiries about this project to Abby Nam (nama@lafayet
 
 ### Youtube Links
 * [Tutorial/Walkthrough for Notebook](https://youtu.be/RHqY-PXaXHY)
-* [Presentation](PLACEHOLDERLINK)
+* [Presentation](https://www.youtube.com/watch?v=x3tjVVJ61Jc)
 
 ### Run Code on Posit Cloud
 You may need to create a Posit Cloud login to access the notebook. To run the RMarkdown file, click the "DS_FinalProject.Rmd" file under the Files panel. Install necessary packages and dependencies if prompted. For the best performance and readability, switch to Visual mode and run the chunks instead of knitting the document: 
