@@ -176,7 +176,7 @@ Since the BRFSS lacked direct assessments of vaccination attitudes, we would be 
 Please direct any further inquiries about this project to Abby Nam (nama@lafayette.edu) and/or Lilly Zarmehrbakhsh (zarmehrl@lafayette.edu).
 
 ### Youtube Links
-* [Tutorial for Notebook](PLACEHOLDERLINK)
+* [Tutorial/Walkthrough for Notebook]([https://youtu.be/RHqY-PXaXHY))
 * [Presentation](PLACEHOLDERLINK)
 
 ### Run Code on Posit Cloud
